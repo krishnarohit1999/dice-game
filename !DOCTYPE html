@@ -1,0 +1,7 @@
+dice-game/
+│
+├── dice_game.py         # Your main Python script
+├── README.md            # Description & usage instructions
+├── LICENSE              # Open-source license (MIT, etc.)
+└── docs/
+    └── screenshot.png   # Optional screenshot of terminal output
